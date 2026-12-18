@@ -7,7 +7,7 @@ on:
 
 permissions:
   contents: read
-
+  
 env:
   NDK_VERSION: "27.2.12479018"
 
